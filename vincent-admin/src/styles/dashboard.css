@@ -1,0 +1,62 @@
+.dashboard-root {
+  display: grid;
+  gap: 16px;
+}
+
+.dashboard-grid {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: 2fr 1fr;
+  align-items: stretch;
+}
+
+/* LEFT */
+.dashboard-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard-card-fill {
+  flex: 1;
+}
+
+/* RIGHT */
+.dashboard-right {
+  display: grid;
+  gap: 16px;
+}
+
+/* PAGINATION */
+.dashboard-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding-top: 12px;
+}
+
+.dashboard-page-text {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* TIPS */
+.dashboard-tip-text {
+  color: var(--muted);
+}
+
+/* macOS button */
+.dashboard-page-btn {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.dashboard-page-btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.4;
+}
